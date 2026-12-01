@@ -1,0 +1,369 @@
+body{
+    direction: rtl;
+}
+a.logo {
+    float: right;
+}
+.banner .banner-txt-wrap .banner-lt .c-btn{
+    float: right;
+}
+.banner .banner-txt-wrap .banner-lt h2{
+    text-align: right;
+}
+.banner .banner-rt .vdio-bx .video-btn a{
+    float: right; padding-right: 30px;
+}
+p{
+    text-align: right;
+}
+.banner .banner-rt .vdio-bx .video-btn img{
+    margin-right: 0px; margin-left: 10px;
+}
+.banner::before{
+    transform:scaleX(-1); left: inherit; right: 0px;
+}
+.banner::after{
+    transform:scaleX(-1); left: 0px; right: inherit;
+}
+header .lang{
+    margin-left: 30px; margin-right: 0px;
+}
+header .burger{
+    transform:scaleX(-1);
+}
+.sidenav{
+    right: inherit; left: 0px;
+}
+.fixdPh.buttons{
+    right: inherit; left: 30px;
+}
+.owl-carousel{
+    direction: ltr !important;
+}
+.hm-sec-5 .slider{
+    direction: ltr !important;
+}
+.hm-sec-2 .c-btn{
+    float: right;
+}
+.hm-sec-2 h3{
+    text-align: right; padding-left: 0; padding-right: 19%;
+}
+.hm-sec-2 span{
+    left: inherit; right: 0px;
+}
+.hm-sec-2 h2{
+    padding-left: 0px;padding-right: 19%; text-align: right;
+}
+.hm-sec-3 .servicez .owl-nav{
+    right: inherit; left: 0px;
+}
+.hm-sec-3 h3{
+    text-align: right;
+}
+.hm-sec-3 h3 span{
+    left: inherit; right: 0px;
+}
+.hm-sec-6 .hm-evnts h3{
+    padding-left: 0px; padding-right: 7%; text-align: right;
+}
+.hm-sec-6 .hm-evnts h3 span{
+    left: inherit; right: 0px;
+}
+.fixdPh .slide{
+    left: 12px; right: inherit;
+}
+.fixdPh .button{
+    right: inherit; left: 0px;
+}
+.about_inr .lft{
+    float: right;
+}
+.about_inr .lft .tt{
+    text-align: right;
+}
+section.vsms .vsB{
+    float: right;
+}
+section.vsms .tt{
+    text-align: right;
+}
+footer{
+    float: inherit;
+}
+.flt{
+    text-align: right;
+}
+.footer-socket .flt p{
+    float: right;
+}
+.footer-socket .frt p{
+    float: left;
+}
+footer .ftr-contaner ul li{
+    text-align: right;
+}
+footer .ftr-contaner h4{
+    text-align: right;
+}
+footer .ftr-contaner ul{
+    text-align: right;
+}
+footer .ftr-contaner .ftr-social li{
+    margin-left: 10px; margin-right: 0px;
+}
+section.service_inr .srv ul li{
+    float: right;
+}
+.serv_dtls .cnBtn .cTtl {
+    float: right;
+}
+.serv_dtls .cnBtn .cBtns {
+    float: left;
+}
+.serv_dtls .lft .srBx{
+    text-align: right;
+}
+.team_dtls .Sldbx .lft{
+    float: right;
+}
+.team_dtls .media-gallery-thumbnail-carousel{
+    right: inherit; left: 0px;
+}
+.team_dtls .media-gallery-main-carousel .owl-nav.disabled{
+    right: inherit; left: 0px;
+}
+.team_dtls .Sldbx .rgt .dtl{
+    text-align: right;
+}
+.event_inr .lft .evtBx{
+    text-align: right;
+}
+.event_inr .lft .evtBx .cnt{
+    float: right;
+}
+.upcoming_evt .owl-nav{
+    left: 300px; right: inherit;
+}
+.upcoming_evt .ttl{
+    text-align: right;
+}
+.upcoming_evt .crBx .evt a.cnts{
+    text-align: right;
+}
+.upcoming_evt .crBx .evt a.cnts span{
+    float: right;
+}
+.upcoming_evt .crBx .evt .imb .dT{
+    right: inherit; left: 20px;
+}
+.event_dtls .cnBtn .cTtl {
+    float: right;
+}
+.event_dtls .cnBtn .cBtns {
+    float: left;
+}
+section#map{
+    direction: ltr;
+}
+.cntSc .lft{
+    float: right; text-align: right;
+}
+.cntSc .rgt{
+    z-index: 1; position: relative;
+}
+.cntSc::after{
+    left: inherit; right: 0px;
+}
+.cntSc .lft .cTb ul{
+    padding-right: 0px;
+}
+.cntSc .lft .cTb ul li img{
+    padding-right: 0px; padding-left: 16px;
+}
+.cntSc .lft{
+    padding-right: 0px; padding-left:105px ;
+}
+.cntSc .lft .ttS .tl{
+    float: right;
+}
+.cntSc .lft .ttS .scl{
+    float: left;
+}
+.cntSc .rgt{
+    padding-right: 50px;
+}
+.cntSc .rgt .frmBx .tt{
+    text-align: right;
+}
+.cntSc .rgt .frmBx form ul{
+    padding-right: 0px;
+}
+.cntSc .rgt .frmBx form ul li button{
+    float: right;
+}
+footer{
+    display: inline-block;
+}
+.hm-sec-5 .team-name{
+    padding: 20px 30px 20px 10px;
+}
+.hm-sec-5 .team-name small{
+    float: right;
+}
+section.inrBnr span{
+    left: inherit; right: 0px;
+}
+section.service_inr .srv ul{
+    padding-right: 0px;
+}
+section.service_inr .srv ul li .srBx .ct p{
+    text-align: center;
+}
+section.service_inr .srv ul li .srBx{
+    min-height: 438px;
+}
+section.service_inr .srv ul li.scDb a{
+    float: right; margin-right: 0px;
+}
+.event_inr .lft{
+    float: right;
+}
+.event_dtls .lft{
+    float: right; text-align: right;
+}
+@media only screen and (max-width:1780px){
+    section.service_inr .srv ul li .srBx {
+        min-height: 612px;
+    }
+}
+
+@media only screen and (max-width:1580px){
+
+}
+
+@media only screen and (max-width:1380px){
+    section.service_inr .srv ul li .srBx {
+        min-height: 546px;
+    }
+    .upcoming_evt .owl-nav {
+        left: 185px;
+    }
+}
+@media only screen and (max-width:1200px){
+    section.service_inr .srv ul li .srBx {
+        min-height: 438px;
+    }
+    .upcoming_evt .owl-nav {
+        left: 0px;
+    }
+}
+@media only screen and (max-width: 1024px){
+    .hm-sec-6{
+        overflow: hidden;
+    }
+    .hm-sec-6 .hm-evnts{
+        right: 6%;
+    }
+    section.service_inr .srv ul li .srBx {
+        min-height: 398px;
+    }
+    .event_dtls .cnBtn .cBtns ul{
+        padding-right: 0px;
+    }
+    .event_dtls .cnBtn .cBtns ul li a.cntB{
+        margin-right: 16px;
+    }
+}
+@media only screen and (max-width: 920px){
+    .hm-sec-6 .hm-evnts {
+        right: inherit;
+    }
+    .hm-sec-6{
+        overflow: hidden;
+    }
+    .cntSc .lft{
+        padding-left: 35px;
+    }
+    .cntSc .rgt .frmBx{
+        padding-left: 0px;
+    }
+}
+@media only screen and (max-width: 767px){
+    .hm-sec-6 .hm-evnts {
+        right: inherit;
+    }
+    .hm-sec-6{
+        overflow: hidden;
+    }
+    .hm-sec-6 .hm-evnts{
+        padding: 0px 22px;
+    }
+    .hm-sec-6 .hm-evnts h3{
+        float: right;
+    }
+    .footer-socket .frt p{
+        float: right !important;
+    }
+    .about_inr .rgt .bx{
+        padding-left: 0px; padding-right: 18px;
+    }
+    section.service_inr .srv ul li .srBx {
+        min-height: 444px;
+    }
+    .cntSc .rgt{
+        padding-right: 0px;
+    }
+    .event_dtls .cnBtn .cBtns{
+        float: right;
+    }
+}
+@media only screen and (max-width: 640px){
+    .footer-socket .frt p{
+        float: right !important;
+    }
+    .fixdPh.buttons{
+        left: 13px;
+    }
+    section.service_inr .srv ul li .srBx{
+        min-height: inherit;
+    }
+    .serv_dtls .cnBtn .cBtns{
+        float: right;
+    }
+    .serv_dtls .cnBtn .cBtns ul{
+        padding-right: 0px;
+    }
+    .cntSc .lft{
+        padding-left: 0px;
+    }
+}
+@media only screen and (max-width: 480px){
+    header .lang {
+        margin-left: 10px;
+    }
+    .banner .banner-txt-wrap .banner-lt {
+        width: 100%;
+    }
+    .hm-sec-5 .team-name{
+        padding: 20px 30px;
+    }
+    .hm-sec-5 .team-name p{
+        text-align: center; width: 100%;
+    }
+    .hm-sec-5 .team-name small {
+        float: inherit;
+    }
+    .about_inr .rgt .bx{
+        padding-right: 0px;
+    }
+    section.service_inr .srv ul li.scDb .bxCnt{
+        float: right;
+    }
+    .event_dtls .cnBtn .cBtns ul li{
+        float: right;
+    }
+    .event_dtls .cnBtn .cBtns ul li a.cntB{
+        margin-right: 0px;
+    }
+}
